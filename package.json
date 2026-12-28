@@ -1,0 +1,13 @@
+
+{
+  "name": "radar-ultra",
+  "version": "1.0.0",
+  "description": "Servidor externo de RADAR ULTRA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
