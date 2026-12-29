@@ -22,7 +22,7 @@ const server = http.createServer((req, res) => {
       scan_active: false,
       synchronized: false,
       eggs: [],
-      message: "Esperando una fuente autorizada de datos."
+      message: "Servidor conectado correctamente."
     }));
   }
 
