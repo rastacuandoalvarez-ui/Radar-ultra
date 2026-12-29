@@ -1,8 +1,7 @@
-
 {
   "name": "radar-ultra",
   "version": "1.0.0",
-  "description": "Servidor externo de RADAR ULTRA",
+  "description": "Servidor RADAR ULTRA",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
@@ -11,3 +10,5 @@
     "node": ">=18"
   }
 }
+
+  
